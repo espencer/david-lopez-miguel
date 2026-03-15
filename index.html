@@ -25,18 +25,32 @@
             text-align: center;
         }
 
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30%);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
         h1 {
             font-size: 3.75rem;
             font-weight: 300;
             color: #e8e8e8;
             margin-bottom: 2.5rem;
             letter-spacing: 0.05em;
+            animation: fadeInUp 1.5s ease-out forwards;
         }
 
         .links {
             display: flex;
             gap: 1.5rem;
             justify-content: center;
+            opacity: 0;
+            animation: fadeInUp 1.5s ease-out 0.5s forwards;
         }
 
         .links a {
